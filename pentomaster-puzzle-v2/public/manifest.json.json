@@ -1,0 +1,27 @@
+{
+  "id": "com.pentomaster.puzzle.v2",
+  "short_name": "PentoMaster",
+  "name": "PentoMaster Puzzle v2",
+  "description": "Un desafiante rompecabezas de pentominos y lógica para Android.",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#020205",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#020205",
+  "orientation": "portrait",
+  "categories": ["games", "puzzle"]
+}
